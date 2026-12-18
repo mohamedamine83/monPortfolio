@@ -23,7 +23,9 @@
     </div>
     
     
- 
+</body>
     
     
 <?php    include 'v_footer';?>
+
+    

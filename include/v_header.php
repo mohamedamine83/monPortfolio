@@ -6,36 +6,45 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHP.php to edit this template
  */
-
-$navItems = [
+?>
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edit this template
+-->
+<html>
+    
+    <head>
+        <link rel="stylesheet" href="style.css"/> 
+        <meta charset="UTF-8">
+        <title>monPortfolio</title>
+    </head>
+    
+        
+    <?php $navItems = [
     ['label' => 'Accueil',      'href' => 'index.php'           ],
     ['label' => 'Réalisations', 'href' => 'realisations.php'    ],
     ['label' => 'CV',           'href' => 'monCv.php'           ],
     ['label' => 'Contact',      'href' => 'contact.php'         ],
-];
-?>
-<header class="navbar">
-  <div class="container nav-container">
-    <a href="<?= $basePath ?>index.php" class="brand">
-      <span class="brand-name">MAB</span>
-    </a>
-
-    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" onclick="this.nextElementSibling.classList.toggle('open')">
-      <span></span><span></span><span></span>
-    </button>
-
-    <nav class="nav-menu">
-      <ul class="nav-list">
-        <?php foreach ($navItems as $item): ?>
-          <?php $isActive = ($currentPage === $item['href']) ? 'active' : ''; ?>
-          <li>
-            <a href="<?= $basePath . $item['href'] ?>" class="nav-link <?= $isActive ?>">
-              <span class="nav-code"><?= $item['code'] ?></span>
-              <span><?= $item['label'] ?></span>
-            </a>
-          </li>
-        <?php endforeach; ?>
-      </ul>
-    </nav>
-  </div>
-</header>
+    ];
+    ?>
+    <header class="navbar">
+<nav class="navbar">
+        <div class="logo">MAB Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="http://localhost/monPortfolio/public/index.php">Accueil</a></li>
+            <li><a href="http://localhost/monPortfolio/public/realisation.php">Réalisation</a></li>
+            <li><a href="http://localhost/monPortfolio/public/v_cv.php">CV</a></li>
+            <li><a href="http://localhost/monPortfolio/public/projet.php">Projets</a></li>
+            <li><a href="http://localhost/monPortfolio/public/contact.php">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    
+    
+       
+</header>   
+        <body class="main">

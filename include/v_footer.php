@@ -5,10 +5,10 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHP.php to edit this template
  */
 ?>
-<div>
-    <footer>
-        <p>© MAB 2027<p/>
+        </body>
+        
+    <footer class="footer">
+        <p class="text-footer">© MAB 2027<p/>
     </footer>
-</div>
-
-</body>
+    
+</html>
